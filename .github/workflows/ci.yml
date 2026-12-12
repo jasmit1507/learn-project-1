@@ -1,0 +1,9 @@
+name: CI
+
+on: [push]
+
+jobs:
+  ci:
+    uses: jasmit1507/learn-template/.github/workflows/shared-ci.yml@main
+    with:
+      project-name: "learn-project-1"
